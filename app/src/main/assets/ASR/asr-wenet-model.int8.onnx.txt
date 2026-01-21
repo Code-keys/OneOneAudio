@@ -1,0 +1,1 @@
+Download asr-wenet-model.int8.onnx here
